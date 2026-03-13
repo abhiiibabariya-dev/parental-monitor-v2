@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GuardianView - Parental Monitor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Login Screen -->
+  <div id="login-screen" class="screen active">
+    <div class="login-wrapper">
+      <div class="login-left">
+        <div class="login-brand">
+          <span class="material-symbols-rounded brand-icon">shield</span>
+          <span class="brand-text">GuardianView</span>
+        </div>
+        <h1>Keep your family<br><span class="gradient-text">safe online</span></h1>
+        <p>Monitor calls, messages, and social media activity from one secure dashboard.</p>
+        <div class="login-features">
+          <div class="login-feature"><span class="material-symbols-rounded">call</span> Call Monitoring</div>
+          <div class="login-feature"><span class="material-symbols-rounded">chat</span> SMS Tracking</div>
+          <div class="login-feature"><span class="material-symbols-rounded">notifications</span> Social Media Alerts</div>
+          <div class="login-feature"><span class="material-symbols-rounded">location_on</span> Live Location</div>
+          <div class="login-feature"><span class="material-symbols-rounded">videocam</span> Camera Access</div>
+          <div class="login-feature"><span class="material-symbols-rounded">screenshot_monitor</span> Screen Capture</div>
+        </div>
+      </div>
+      <div class="login-right">
+        <div class="login-box">
+          <div id="login-view">
+            <h2>Welcome back</h2>
+            <p class="login-subtitle">Sign in to your account</p>
+            <form id="login-form">
+              <div class="input-group">
+                <span class="material-symbols-rounded input-icon">person</span>
+                <input type="text" id="login-user" placeholder="Username" autocomplete="username">
+              </div>
+              <div class="input-group">
+                <span class="material-symbols-rounded input-icon">lock</span>
+                <input type="password" id="login-pass" placeholder="Password" autocomplete="current-password">
+              </div>
+              <button type="submit" class="btn primary full">
+                <span>Sign In</span>
+                <span class="material-symbols-rounded">arrow_forward</span>
+              </button>
+            </form>
+            <p id="login-error" class="error-msg"></p>
+            <div class="divider"><span>or</span></div>
+            <button type="button" class="btn outline full" id="btn-show-register">
+              <span>Create New Account</span>
+            </button>
+          </div>
+          <div id="register-view" style="display:none;">
+            <h2>Create Account</h2>
+            <p class="login-subtitle">Set up your parent account</p>
+            <form id="register-form">
+              <div class="input-group">
+                <span class="material-symbols-rounded input-icon">person</span>
+                <input type="text" id="reg-user" placeholder="Choose a username" autocomplete="username">
+              </div>
+              <div class="input-group">
+                <span class="material-symbols-rounded input-icon">lock</span>
+                <input type="password" id="reg-pass" placeholder="Choose a password" autocomplete="new-password">
+              </div>
+              <button type="submit" class="btn primary full">
+                <span>Create Account</span>
+                <span class="material-symbols-rounded">arrow_forward</span>
+              </button>
+            </form>
+            <p id="register-error" class="error-msg"></p>
+            <div class="divider"><span>or</span></div>
+            <button type="button" class="btn outline full" id="btn-show-login">
+              <span>Back to Sign In</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Dashboard -->
+  <div id="dashboard-screen" class="screen">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="material-symbols-rounded brand-icon">shield</span>
+        <span class="brand-text">GuardianView</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-item active" data-tab="overview">
+          <span class="material-symbols-rounded">dashboard</span>
+          <span>Overview</span>
+        </a>
+        <a class="nav-item" data-tab="calls">
+          <span class="material-symbols-rounded">call</span>
+          <span>Call Logs</span>
+        </a>
+        <a class="nav-item" data-tab="sms">
+          <span class="material-symbols-rounded">chat</span>
+          <span>SMS Messages</span>
+        </a>
+        <a class="nav-item" data-tab="apps">
+          <span class="material-symbols-rounded">forum</span>
+          <span>App Messages</span>
+        </a>
+        <a class="nav-item" data-tab="screentime">
+          <span class="material-symbols-rounded">timer</span>
+          <span>Screen Time</span>
+        </a>
+        <a class="nav-item" data-tab="contacts">
+          <span class="material-symbols-rounded">contacts</span>
+          <span>Contacts</span>
+        </a>
+        <a class="nav-item" data-tab="browsing">
+          <span class="material-symbols-rounded">language</span>
+          <span>Browsing</span>
+        </a>
+        <a class="nav-item" data-tab="geofence">
+          <span class="material-symbols-rounded">fence</span>
+          <span>Geofencing</span>
+        </a>
+        <a class="nav-item" data-tab="location">
+          <span class="material-symbols-rounded">location_on</span>
+          <span>Location</span>
+        </a>
+        <a class="nav-item" data-tab="screenshots">
+          <span class="material-symbols-rounded">screenshot_monitor</span>
+          <span>Screen Capture</span>
+        </a>
+        <a class="nav-item" data-tab="camera">
+          <span class="material-symbols-rounded">videocam</span>
+          <span>Live Camera</span>
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-info">
+          <div class="user-avatar" id="user-avatar">P</div>
+          <div class="user-details">
+            <span class="user-name" id="user-display">Parent</span>
+            <span class="user-role">Administrator</span>
+          </div>
+        </div>
+        <button class="btn-icon" id="btn-logout" title="Sign Out">
+          <span class="material-symbols-rounded">logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="topbar">
+        <button class="btn-icon mobile-menu" id="btn-mobile-menu">
+          <span class="material-symbols-rounded">menu</span>
+        </button>
+        <div class="device-selector">
+          <span class="material-symbols-rounded">smartphone</span>
+          <select id="device-select"><option value="">Select a device...</option></select>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn accent small" id="btn-add-device">
+            <span class="material-symbols-rounded">add</span>
+            <span>Add Device</span>
+          </button>
+          <button class="btn-icon" id="btn-refresh" title="Refresh">
+            <span class="material-symbols-rounded">refresh</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Overview Tab -->
+      <div class="tab-content active" id="tab-overview">
+        <div class="page-header">
+          <h2>Dashboard Overview</h2>
+          <p class="page-desc">Real-time activity summary for the selected device</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card blue">
+            <div class="stat-icon"><span class="material-symbols-rounded">call</span></div>
+            <div class="stat-body">
+              <span class="stat-value" id="stat-calls-today">0</span>
+              <span class="stat-label">Calls Today</span>
+            </div>
+          </div>
+          <div class="stat-card green">
+            <div class="stat-icon"><span class="material-symbols-rounded">chat</span></div>
+            <div class="stat-body">
+              <span class="stat-value" id="stat-sms-today">0</span>
+              <span class="stat-label">SMS Today</span>
+            </div>
+          </div>
+          <div class="stat-card purple">
+            <div class="stat-icon"><span class="material-symbols-rounded">forum</span></div>
+            <div class="stat-body">
+              <span class="stat-value" id="stat-notifs-today">0</span>
+              <span class="stat-label">App Messages Today</span>
+            </div>
+          </div>
+        </div>
+        <div class="stats-grid secondary">
+          <div class="stat-card-mini">
+            <span class="material-symbols-rounded">call_log</span>
+            <div><span class="stat-value-sm" id="stat-calls-total">0</span><span class="stat-label-sm">Total Calls</span></div>
+          </div>
+          <div class="stat-card-mini">
+            <span class="material-symbols-rounded">mark_chat_read</span>
+            <div><span class="stat-value-sm" id="stat-sms-total">0</span><span class="stat-label-sm">Total SMS</span></div>
+          </div>
+          <div class="stat-card-mini">
+            <span class="material-symbols-rounded">notifications_active</span>
+            <div><span class="stat-value-sm" id="stat-notifs-total">0</span><span class="stat-label-sm">Total App Messages</span></div>
+          </div>
+        </div>
+        <div class="card" id="overview-location-card" style="margin-bottom:24px;">
+          <div class="card-header"><h3><span class="material-symbols-rounded">location_on</span> Last Known Location</h3></div>
+          <div class="card-body" style="padding:20px;">
+            <div id="overview-location-info"><p style="color:var(--text-muted);">No location data yet</p></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h3><span class="material-symbols-rounded">history</span> Recent Activity</h3></div>
+          <div class="card-body">
+            <table><thead><tr><th>Time</th><th>Type</th><th>Details</th></tr></thead><tbody id="recent-activity"></tbody></table>
+            <div class="empty-state" id="overview-empty"><span class="material-symbols-rounded">monitoring</span><p>Select a device to view activity</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Call Logs Tab -->
+      <div class="tab-content" id="tab-calls">
+        <div class="page-header"><h2>Call Logs</h2><p class="page-desc">Incoming, outgoing, and missed calls</p></div>
+        <div class="card">
+          <div class="card-body">
+            <table><thead><tr><th>Time</th><th>Number</th><th>Contact</th><th>Type</th><th>Duration</th></tr></thead><tbody id="calls-table"></tbody></table>
+            <div class="empty-state" id="calls-empty"><span class="material-symbols-rounded">call</span><p>No call logs yet</p></div>
+          </div>
+          <div class="card-footer"><div class="pagination" id="calls-pagination"></div></div>
+        </div>
+      </div>
+
+      <!-- SMS Tab -->
+      <div class="tab-content" id="tab-sms">
+        <div class="page-header"><h2>SMS Messages</h2><p class="page-desc">Text messages sent and received</p></div>
+        <div class="card">
+          <div class="card-body">
+            <table><thead><tr><th>Time</th><th>Number</th><th>Contact</th><th>Type</th><th>Message</th></tr></thead><tbody id="sms-table"></tbody></table>
+            <div class="empty-state" id="sms-empty"><span class="material-symbols-rounded">chat</span><p>No SMS messages yet</p></div>
+          </div>
+          <div class="card-footer"><div class="pagination" id="sms-pagination"></div></div>
+        </div>
+      </div>
+
+      <!-- App Messages Tab -->
+      <div class="tab-content" id="tab-apps">
+        <div class="page-header"><h2>App Messages</h2><p class="page-desc">WhatsApp, Instagram, Telegram, Snapchat and more</p></div>
+        <div class="app-chips" id="app-chips"></div>
+        <div class="card">
+          <div class="card-body">
+            <table><thead><tr><th>Time</th><th>App</th><th>Sender</th><th>Title</th><th>Message</th></tr></thead><tbody id="apps-table"></tbody></table>
+            <div class="empty-state" id="apps-empty"><span class="material-symbols-rounded">forum</span><p>No app messages yet</p></div>
+          </div>
+          <div class="card-footer"><div class="pagination" id="apps-pagination"></div></div>
+        </div>
+      </div>
+
+      <!-- Screen Time Tab -->
+      <div class="tab-content" id="tab-screentime">
+        <div class="page-header"><h2>Screen Time</h2><p class="page-desc">Daily app usage breakdown</p></div>
+        <div class="card">
+          <div class="card-header"><h3><span class="material-symbols-rounded">timer</span> App Usage</h3></div>
+          <div class="card-body">
+            <div id="screentime-list"></div>
+            <div class="empty-state" id="screentime-empty"><span class="material-symbols-rounded">timer</span><p>No screen time data yet</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contacts Tab -->
+      <div class="tab-content" id="tab-contacts">
+        <div class="page-header"><h2>Contact Monitoring</h2><p class="page-desc">Most frequent contacts</p></div>
+        <div class="card">
+          <div class="card-body">
+            <table><thead><tr><th>Contact Name</th><th>Phone Number</th><th>Calls</th><th>Messages</th><th>Last Contact</th></tr></thead><tbody id="contacts-table"></tbody></table>
+            <div class="empty-state" id="contacts-empty"><span class="material-symbols-rounded">contacts</span><p>No contact data yet</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Browsing Tab -->
+      <div class="tab-content" id="tab-browsing">
+        <div class="page-header"><h2>Browsing History</h2><p class="page-desc">Web activity</p></div>
+        <div class="card">
+          <div class="card-body">
+            <table><thead><tr><th>Time</th><th>URL</th><th>Title</th><th>Browser</th></tr></thead><tbody id="browsing-table"></tbody></table>
+            <div class="empty-state" id="browsing-empty"><span class="material-symbols-rounded">language</span><p>No browsing history yet</p></div>
+          </div>
+          <div class="card-footer"><div class="pagination" id="browsing-pagination"></div></div>
+        </div>
+      </div>
+
+      <!-- Geofence Tab -->
+      <div class="tab-content" id="tab-geofence">
+        <div class="page-header"><h2>Geofencing</h2><p class="page-desc">Set location alerts</p></div>
+        <div class="card" style="margin-bottom:24px;">
+          <div class="card-header"><h3><span class="material-symbols-rounded">add_location</span> Add New Geofence</h3></div>
+          <div class="card-body" style="padding:20px;">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;">
+              <input id="geo-name" placeholder="Zone name (e.g. School, Home)" style="padding-left:14px;">
+              <input id="geo-radius" placeholder="Radius (meters)" type="number" value="200" style="padding-left:14px;">
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;">
+              <input id="geo-lat" placeholder="Latitude" type="number" step="any" style="padding-left:14px;">
+              <input id="geo-lon" placeholder="Longitude" type="number" step="any" style="padding-left:14px;">
+            </div>
+            <button class="btn primary full" id="btn-add-geofence">
+              <span class="material-symbols-rounded">add</span><span>Add Geofence</span>
+            </button>
+          </div>
+        </div>
+        <div class="card" style="margin-bottom:24px;">
+          <div class="card-header"><h3><span class="material-symbols-rounded">fence</span> Active Geofences</h3></div>
+          <div class="card-body">
+            <table><thead><tr><th>Name</th><th>Latitude</th><th>Longitude</th><th>Radius</th><th>Actions</th></tr></thead><tbody id="geofence-table"></tbody></table>
+            <div class="empty-state" id="geofence-empty"><span class="material-symbols-rounded">fence</span><p>No geofences configured yet</p></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h3><span class="material-symbols-rounded">history</span> Recent Geofence Events</h3></div>
+          <div class="card-body">
+            <table><thead><tr><th>Time</th><th>Zone</th><th>Event</th></tr></thead><tbody id="geofence-events-table"></tbody></table>
+            <div class="empty-state" id="geofence-events-empty"><span class="material-symbols-rounded">notifications</span><p>No geofence events yet</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Location Tab -->
+      <div class="tab-content" id="tab-location">
+        <div class="page-header"><h2>Location Tracking</h2><p class="page-desc">Real-time location of the device</p></div>
+        <div class="card" style="margin-bottom:24px;">
+          <div class="card-header"><h3><span class="material-symbols-rounded">my_location</span> Current Location</h3></div>
+          <div class="card-body" style="padding:0;"><div id="location-map" style="width:100%;height:450px;background:var(--bg-elevated);"></div></div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h3><span class="material-symbols-rounded">history</span> Location History</h3></div>
+          <div class="card-body">
+            <table><thead><tr><th>Time</th><th>Latitude</th><th>Longitude</th><th>Accuracy</th><th>Map</th></tr></thead><tbody id="location-table"></tbody></table>
+            <div class="empty-state" id="location-empty"><span class="material-symbols-rounded">location_off</span><p>No location data yet</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Screenshots Tab -->
+      <div class="tab-content" id="tab-screenshots">
+        <div class="page-header"><h2>Screen Capture</h2><p class="page-desc">See what's happening on your child's screen</p></div>
+        <div class="card" style="margin-bottom:24px;">
+          <div class="card-header" style="display:flex;align-items:center;justify-content:space-between;">
+            <h3><span class="material-symbols-rounded">screenshot_monitor</span> Latest Screenshot</h3>
+            <button class="btn accent small" id="btn-request-screenshot">
+              <span class="material-symbols-rounded">photo_camera</span><span>Request New</span>
+            </button>
+          </div>
+          <div class="card-body" style="padding:20px;">
+            <div id="latest-screenshot" style="text-align:center;">
+              <div class="empty-state" id="screenshot-empty"><span class="material-symbols-rounded">screenshot_monitor</span><p>No screenshots captured yet</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h3><span class="material-symbols-rounded">history</span> Screenshot History</h3></div>
+          <div class="card-body">
+            <div id="screenshot-gallery" class="screenshot-gallery"></div>
+            <div class="empty-state" id="screenshot-history-empty"><span class="material-symbols-rounded">collections</span><p>No screenshot history</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Camera Tab -->
+      <div class="tab-content" id="tab-camera">
+        <div class="page-header"><h2>Live Camera</h2><p class="page-desc">Access device camera feed remotely</p></div>
+        <div class="card" style="margin-bottom:24px;">
+          <div class="card-header" style="display:flex;align-items:center;justify-content:space-between;">
+            <h3><span class="material-symbols-rounded">videocam</span> Camera Feed</h3>
+            <div style="display:flex;gap:8px;">
+              <button class="btn accent small" id="btn-toggle-camera">
+                <span class="material-symbols-rounded">cameraswitch</span><span>Switch Camera</span>
+              </button>
+              <button class="btn primary small" id="btn-request-camera">
+                <span class="material-symbols-rounded">photo_camera</span><span>Capture Now</span>
+              </button>
+            </div>
+          </div>
+          <div class="card-body" style="padding:20px;">
+            <div id="camera-feed-container" style="text-align:center;">
+              <div class="empty-state" id="camera-empty">
+                <span class="material-symbols-rounded">videocam_off</span>
+                <p>No camera feed available. Request a capture to start.</p>
+              </div>
+              <img id="camera-feed" style="display:none;width:100%;max-width:640px;border-radius:12px;border:1px solid var(--border);" alt="Camera Feed">
+              <p id="camera-timestamp" style="display:none;color:var(--text-secondary);font-size:13px;margin-top:10px;">
+                <span class="material-symbols-rounded" style="font-size:16px;vertical-align:middle;">schedule</span>
+                <span id="camera-time-text"></span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h3><span class="material-symbols-rounded">history</span> Camera Capture History</h3></div>
+          <div class="card-body">
+            <div id="camera-gallery" class="screenshot-gallery"></div>
+            <div class="empty-state" id="camera-history-empty"><span class="material-symbols-rounded">collections</span><p>No camera captures yet</p></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Add Device Modal -->
+    <div class="modal-overlay" id="device-modal">
+      <div class="modal">
+        <div class="modal-header">
+          <h2><span class="material-symbols-rounded">add_circle</span> Register New Device</h2>
+          <button class="btn-icon" id="btn-cancel-device"><span class="material-symbols-rounded">close</span></button>
+        </div>
+        <div class="modal-body">
+          <div class="input-group">
+            <span class="material-symbols-rounded input-icon">badge</span>
+            <input type="text" id="device-name" placeholder="Device name (e.g. Sarah's Phone)">
+          </div>
+          <div class="input-group">
+            <span class="material-symbols-rounded input-icon">phone_android</span>
+            <select id="device-platform">
+              <option value="android">Android</option>
+              <option value="ios">iOS</option>
+            </select>
+          </div>
+          <button class="btn primary full" id="btn-save-device">
+            <span class="material-symbols-rounded">check</span><span>Register Device</span>
+          </button>
+          <div class="device-result" id="device-result"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

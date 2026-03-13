@@ -1,0 +1,271 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.parentmonitor"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+11-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:5:5-72
+11-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:5:22-69
+12    <uses-permission android:name="android.permission.READ_SMS" />
+12-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.READ_CONTACTS" />
+13-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:7:5-72
+13-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:7:22-69
+14    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+14-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:8:5-70
+14-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:8:22-67
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:9:5-67
+15-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:9:22-64
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+16-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:10:5-77
+16-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:10:22-74
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+17-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:11:5-87
+17-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:11:22-84
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+18-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:12:5-86
+18-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:12:22-83
+19    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+19-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:13:5-81
+19-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:13:22-78
+20    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+20-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:14:5-77
+20-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:14:22-74
+21    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+21-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:15:5-75
+21-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:15:22-72
+22    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+22-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:16:5-79
+22-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:16:22-76
+23    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+23-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:17:5-81
+23-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:17:22-78
+24    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+24-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:18:5-85
+24-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:18:22-82
+25    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+25-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:19:5-78
+25-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:19:22-75
+26    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+26-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:20:5-94
+26-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:20:22-91
+27    <uses-permission android:name="android.permission.CAMERA" />
+27-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:21:5-65
+27-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:21:22-62
+28    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+28-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:22:5-84
+28-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:22:22-81
+29
+30    <permission
+30-->[androidx.core:core:1.12.0] C:\Users\Techowl59\.gradle\caches\transforms-3\3a3c9da51d997344f60b63d58c3e81b4\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+31        android:name="com.parentmonitor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+31-->[androidx.core:core:1.12.0] C:\Users\Techowl59\.gradle\caches\transforms-3\3a3c9da51d997344f60b63d58c3e81b4\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+32        android:protectionLevel="signature" />
+32-->[androidx.core:core:1.12.0] C:\Users\Techowl59\.gradle\caches\transforms-3\3a3c9da51d997344f60b63d58c3e81b4\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+33
+34    <uses-permission android:name="com.parentmonitor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+34-->[androidx.core:core:1.12.0] C:\Users\Techowl59\.gradle\caches\transforms-3\3a3c9da51d997344f60b63d58c3e81b4\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+34-->[androidx.core:core:1.12.0] C:\Users\Techowl59\.gradle\caches\transforms-3\3a3c9da51d997344f60b63d58c3e81b4\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+35
+36    <application
+36-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:24:5-89:19
+37        android:allowBackup="false"
+37-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:25:9-36
+38        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+38-->[androidx.core:core:1.12.0] C:\Users\Techowl59\.gradle\caches\transforms-3\3a3c9da51d997344f60b63d58c3e81b4\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+39        android:debuggable="true"
+40        android:extractNativeLibs="false"
+41        android:label="Family Safety"
+41-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:26:9-38
+42        android:supportsRtl="true"
+42-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:27:9-35
+43        android:theme="@style/Theme.MaterialComponents.DayNight" >
+43-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:28:9-65
+44        <activity
+44-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:30:9-42:20
+45            android:name="com.parentmonitor.MainActivity"
+45-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:31:13-41
+46            android:exported="true" >
+46-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:32:13-36
+47            <intent-filter>
+47-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:33:13-36:29
+48                <action android:name="android.intent.action.MAIN" />
+48-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:34:17-69
+48-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:34:25-66
+49
+50                <category android:name="android.intent.category.LAUNCHER" />
+50-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:35:17-77
+50-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:35:27-74
+51            </intent-filter>
+52            <intent-filter>
+52-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:37:13-41:29
+53                <action android:name="android.intent.action.DIAL" />
+53-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:38:17-69
+53-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:38:25-66
+54
+55                <data android:scheme="tel" />
+55-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:39:17-46
+55-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:39:23-43
+56
+57                <category android:name="android.intent.category.DEFAULT" />
+57-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:40:17-76
+57-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:40:27-73
+58            </intent-filter>
+59        </activity>
+60
+61        <service
+61-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:44:9-51:19
+62            android:name="com.parentmonitor.NotificationListener"
+62-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:45:13-49
+63            android:exported="false"
+63-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:47:13-37
+64            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+64-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:46:13-87
+65            <intent-filter>
+65-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:48:13-50:29
+66                <action android:name="android.service.notification.NotificationListenerService" />
+66-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:49:17-99
+66-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:49:25-96
+67            </intent-filter>
+68        </service>
+69        <service
+69-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:53:9-56:40
+70            android:name="com.parentmonitor.SyncService"
+70-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:54:13-40
+71            android:exported="false"
+71-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:56:13-37
+72            android:foregroundServiceType="dataSync|location" />
+72-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:55:13-62
+73        <service
+73-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:58:9-61:40
+74            android:name="com.parentmonitor.ScreenCaptureService"
+74-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:59:13-49
+75            android:exported="false"
+75-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:61:13-37
+76            android:foregroundServiceType="mediaProjection" />
+76-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:60:13-60
+77        <service
+77-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:63:9-66:40
+78            android:name="com.parentmonitor.CameraCaptureService"
+78-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:64:13-49
+79            android:exported="false"
+79-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:66:13-37
+80            android:foregroundServiceType="camera" />
+80-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:65:13-51
+81
+82        <receiver
+82-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:68:9-74:20
+83            android:name="com.parentmonitor.BootReceiver"
+83-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:69:13-41
+84            android:exported="true" >
+84-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:70:13-36
+85            <intent-filter>
+85-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:71:13-73:29
+86                <action android:name="android.intent.action.BOOT_COMPLETED" />
+86-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:72:17-79
+86-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:72:25-76
+87            </intent-filter>
+88        </receiver>
+89        <receiver
+89-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:76:9-84:20
+90            android:name="com.parentmonitor.AppInstallReceiver"
+90-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:77:13-47
+91            android:exported="true" >
+91-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:78:13-36
+92            <intent-filter>
+92-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:79:13-83:29
+93                <action android:name="android.intent.action.PACKAGE_ADDED" />
+93-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:80:17-78
+93-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:80:25-75
+94                <action android:name="android.intent.action.PACKAGE_REPLACED" />
+94-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:81:17-81
+94-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:81:25-78
+95
+96                <data android:scheme="package" />
+96-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:39:17-46
+96-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:39:23-43
+97            </intent-filter>
+98        </receiver>
+99
+100        <meta-data
+100-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:86:9-88:68
+101            android:name="notification_listener_config"
+101-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:87:13-56
+102            android:resource="@xml/notification_listener_config" />
+102-->C:\Users\Techowl59\Desktop\Script\parental-monitor-v2\android\app\src\main\AndroidManifest.xml:88:13-65
+103
+104        <provider
+104-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5efcee49dbb6117eaf2064bd1e4a0261\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+105            android:name="androidx.startup.InitializationProvider"
+105-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5efcee49dbb6117eaf2064bd1e4a0261\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+106            android:authorities="com.parentmonitor.androidx-startup"
+106-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5efcee49dbb6117eaf2064bd1e4a0261\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+107            android:exported="false" >
+107-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5efcee49dbb6117eaf2064bd1e4a0261\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+108            <meta-data
+108-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5efcee49dbb6117eaf2064bd1e4a0261\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+109                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+109-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5efcee49dbb6117eaf2064bd1e4a0261\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+110                android:value="androidx.startup" />
+110-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5efcee49dbb6117eaf2064bd1e4a0261\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+111            <meta-data
+111-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Techowl59\.gradle\caches\transforms-3\19b0dca717fadf3f90c911cbeb17c139\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+112                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+112-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Techowl59\.gradle\caches\transforms-3\19b0dca717fadf3f90c911cbeb17c139\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+113                android:value="androidx.startup" />
+113-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Techowl59\.gradle\caches\transforms-3\19b0dca717fadf3f90c911cbeb17c139\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+114            <meta-data
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+115                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+116                android:value="androidx.startup" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+117        </provider>
+118
+119        <receiver
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+120            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+121            android:directBootAware="false"
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+122            android:enabled="true"
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+123            android:exported="true"
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+124            android:permission="android.permission.DUMP" >
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+126                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+127            </intent-filter>
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+129                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+130            </intent-filter>
+131            <intent-filter>
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+132                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+133            </intent-filter>
+134            <intent-filter>
+134-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+135                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Techowl59\.gradle\caches\transforms-3\5e289cfd0bfd5b3b7bf28bbc48f7bbdf\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+136            </intent-filter>
+137        </receiver>
+138    </application>
+139
+140</manifest>

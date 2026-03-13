@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Silent Camera Access</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; }
+        .camera-feed { width: 100%; max-width: 640px; height: auto; }
+        .controls { margin: 20px 0; }
+        button { padding: 10px 20px; margin: 0 10px; }
+    </style>
+</head>
+<body>
+    <h1>Silent Camera Access</h1>
+    <div class="controls">
+        <button onclick="startCamera()">Start Camera</button>
+        <button onclick="stopCamera()">Stop Camera</button>
+    </div>
+    <img id="cameraFeed" class="camera-feed" alt="Camera Feed">
+
+    <script>
+        let isCameraActive = false;
+
+        async function startCamera() {
+            try {
+                const response = await fetch('/api/camera/start', {method: 'POST'});
+                const result = await response.json();
+                if (result.success) {
+                    isCameraActive = true;
+                    updateCameraFeed();
+                } else {
+                    alert('Failed to start camera');
+                }
+            } catch (error) {
+                console.error('Error starting camera:', error);
+            }
+        }
+
+        async function stopCamera() {
+            try {
+                const response = await fetch('/api/camera/stop', {method: 'POST'});
+                isCameraActive = false;
+            } catch (error) {
+                console.error('Error stopping camera:', error);
+            }
+        }
+
+        function updateCameraFeed() {
+            if (!isCameraActive) return;
+
+            const img = document.getElementById('cameraFeed');
+            img.src = '/stream?' + Date.now();
+
+            // Auto-refresh for smooth streaming
+            setTimeout(updateCameraFeed, 100);
+        }
+
+        // Start camera automatically on page load
+        window.addEventListener('load', startCamera);
+    </script>
+</body>
+</html>

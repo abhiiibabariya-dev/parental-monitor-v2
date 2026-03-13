@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+*.db
+.env
+node_modules/
+*.apk
+venv/
+.venv/
+monitor.db

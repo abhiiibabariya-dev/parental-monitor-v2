@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.parentmonitor.app-merged_res-31:/xml_notification_listener_config.xml.flat",
+        "source": "com.parentmonitor.app-main-33:/xml/notification_listener_config.xml"
+    }
+]
